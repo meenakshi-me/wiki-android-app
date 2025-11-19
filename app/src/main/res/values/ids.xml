@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="refresh_trending" type="id">refresh_trending</item>
+    <item name="refresh_image" type="id">refresh_image</item>
+</resources>

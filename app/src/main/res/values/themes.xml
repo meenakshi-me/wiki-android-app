@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#3366cc</item>
+        <item name="colorPrimaryDark">#2a4b8d</item>
+        <item name="colorAccent">#3366cc</item>
+        <item name="android:windowBackground">#f8f9fa</item>
+        <item name="android:navigationBarColor">#3366cc</item>
+    </style>
+</resources>
